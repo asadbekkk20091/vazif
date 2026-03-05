@@ -1,0 +1,347 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+list-style: none;
+color: #000000;
+   
+}
+
+.con{
+
+}
+
+.box{
+    display: flex;
+justify-content: center;
+gap: 70px;
+margin: -40px;
+
+}
+
+
+
+
+.logo img{
+margin-left: 40px;
+}
+
+.sss{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+}
+
+.box button{
+    background-color: rgb(83, 83, 255);
+    color: #fffdfd;
+    width: 100px;
+    height: 30px;
+    border-radius: 4px;
+    border: solid 1px rgb(255, 255, 255);
+  
+}
+
+.dd p{
+    display: flex;
+    justify-content: center;
+   
+}
+
+.ll{
+    display: flex;
+    justify-content: center;
+ color: #777474;
+}
+
+
+.mm{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.jj{
+    display: flex;
+    justify-content: center;
+}
+
+.kkk{
+    display: flex;
+    justify-content: center;
+}
+
+.varo h3{
+color: #13c213;
+margin-left: 30px;
+}
+.varo h1{
+
+margin-left: 30px;
+}
+
+.varo p{
+
+margin-left: 30px;
+}
+
+.varo button{
+width: 90px;
+height: 20px;
+color: #000000;
+background-color: rgb(255, 255, 255);
+border-radius: 3px;
+border: solid 1px rgb(0, 0, 0);
+margin-left: 30px;
+}
+
+.varo img{
+float: right;
+}
+
+.varo h1{
+font-size: 50px;
+
+}
+
+
+
+.ey h3{
+color: #ddca1d;
+margin-left: 900px;
+}
+
+.ey h1{
+
+margin-left: 900px;
+font-size: 50px;
+}
+.ey p{
+
+margin-left: 900px;
+}
+
+.ey button{
+width: 90px;
+height: 20px;
+color: #000000;
+background-color: rgb(255, 248, 248);
+border-radius: 3px;
+margin-left: 900px;
+border: solid 1px rgb(0, 0, 0);
+}
+
+.ey img{
+
+margin-top: -260px;
+}
+
+
+
+.salik{
+    width: 1350px;
+    height: 1000px;
+
+    background-color: #040333;
+    width: 1350px;
+    height: 1000px;
+   
+
+}
+
+.box3{
+    display: flex;
+    justify-content: center;
+   
+}
+
+
+.qw h1{
+display: flex;
+justify-content: center;
+color: #ffffff;
+ font-size: 70px;
+}
+.nel p{
+display: flex;
+justify-content: center;
+color: #ffffff;
+}
+
+
+.vbn button{
+    width: 150px;
+    height: 30px;
+    background-color: #0a0885;
+    color: #fffcfc;
+    border-radius: 5px;
+  border: solid 1px rgb(255, 255, 255);
+}
+.vbn{
+    display: flex;
+    justify-content: center;
+}
+
+.ret h3{
+color: #ffffff;
+margin-left: 900px;
+}
+
+.ret h1{
+color: #ffffff;
+margin-left: 900px;
+}
+.ret p{
+color: #ffffff;
+margin-left: 900px;
+}
+.ret button{
+    border-radius: 5px;
+    height: 29px;
+color: #ffffff;
+background-color: #0a0885;
+border: solid 1px rgb(255, 255, 255);
+margin-left: 900px;
+
+}
+
+.ret img{
+    margin-top: -399px;
+}
+ 
+.ret{
+    background-color: #040333;
+    height: 530px;
+    border:solid 2px rgb(255, 243, 255)
+    
+}
+.nen{
+    background-color: #000000;
+    width: 1350px;
+    height: 900px;
+}
+
+.ooo button{
+  background-color: #dd10b1;
+  color: #fffdfd;
+  border-radius: 8px;
+  width:50px ;
+  height: 30px;
+
+}
+
+.ooo{
+      display: flex;
+  justify-content: center;
+}
+
+.box6 h1{
+    color: #fff4f4;
+    display: flex;
+    justify-content: center;
+    font-size: 60px;
+}
+
+.box7 p{
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+
+.xxx button{
+   border-radius: 6px;
+    background-color: #4b48db;
+    color: #fff5f5;
+    width: 150px;
+    height: 30px;
+    
+}
+
+.xxx{
+      display: flex;
+    justify-content: center;
+}
+
+
+
+.mam{
+    background-color: #fffdfd;
+    width: 1000px;
+    height: 400px;
+}
+
+
+.boxx{
+    margin-left: 745px;
+}
+
+.kok h1{
+    margin-left: 740px;
+     font-size: 70px;
+}
+
+.kok img{
+    margin-left: 800px;
+   
+}
+
+.kok p{
+    margin-left: 750px;
+}
+
+
+
+
+
+.kod h1{
+font-size: 70px;
+
+}
+
+
+.kod{
+    margin-top: -220px;
+    margin-left: 30px;
+}
+
+.uyu{
+    width:135im0px ;
+    height:900px ;
+    background-color: #6994cc;
+}
+
+.kola{
+    display: flex;
+    justify-content: center;
+}
+
+.jekk h1{
+    display: flex;
+    justify-content: center;
+    color: #fff3f3;
+    font-size: 70px;
+}
+
+
+
+.saber button{
+  
+    border-radius: 5px;
+    height: 35px;
+color: #ffffff;
+background-color: #000000;
+border: solid 1px rgb(255, 255, 255);
+}
+.cvb{
+    display: flex;
+    justify-content: center;
+}
+.yel p{
+   display: flex;
+   justify-content: center;
+  gap: 40px;
+   color: #fff3f3;
+}
+
+.kod{
+    margin-left: 70px;
+}
